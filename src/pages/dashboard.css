@@ -1,0 +1,147 @@
+
+.dashboard-container {
+  width: 100vw;
+  height: 100vh;
+}
+.namecircle{
+display: flex;
+align-items: end;
+justify-content: end;
+flex-direction: column;
+gap: 10px;
+
+
+margin: 20px 50px 50px 20px;
+}
+.top-circle {
+  width: 100px;
+  height: 100px;
+  background-color:rgb(253, 249, 255);
+  border: 2px solid rgb(0, 0, 0);
+  background: plum;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(5, 0, 0);
+  font-weight: bold;
+ font-size: 24px;
+}
+@media (max-width:480px) {
+  .top-circle {
+    width: 60px;
+    height: 60px;
+    font-size: 14px;
+  }
+}
+@media (min-width:481px) and (max-width:768px) {
+  .top-circle {
+    width: 80px;
+    height: 80px;
+    font-size: 18px;
+  }
+}
+
+
+.logout-btn {
+  padding: 6px 14px;
+  background:white;
+  border: none;
+  color:black;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  opacity: 0.8;
+}
+
+
+.feedbackempty{
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 40px;
+}
+.feedbackempty h1{
+  color: white;
+  padding-bottom:10px ;
+}
+.stars {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.star {
+  color: rgb(182, 178, 178);
+  cursor: pointer;
+  margin: 0 5px;
+  transition: transform 0.2s;
+}
+
+.star:hover {
+  transform: scale(1.2);
+}
+
+.staractive {
+  color: yellow;
+  cursor: pointer;
+  margin: 0 5px;
+  transition: transform 0.2s;
+}
+
+
+.feedback-input {
+  width: 300px;
+  height: 80px;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  resize: none;
+}
+.submit-btn {
+  display: block;
+  width: 300px;
+  padding: 10px;
+  background:linear-gradient(purple,black,purple);
+  color:rgb(231, 230, 230);
+  font-weight: bold;
+  border: 2px solid white;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 20px;
+  transition: background-color 0.2s;
+}
+.submit-btn:hover {
+  background-color: white;
+}
+.review-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex:2;
+ 
+  gap: 15px; 
+ 
+  width: 100vw;
+ 
+}
+.review-card {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.review-name {
+  margin: 0 0 5px 0;
+  font-weight: bold;
+  color: #333;
+}
+.review-stars {
+  margin-bottom: 10px;
+}
